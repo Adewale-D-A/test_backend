@@ -1,0 +1,24 @@
+package com.testapp.test_backend.service;
+
+import java.util.Arrays;
+import java.util.Date;
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.testapp.test_backend.model.Product;
+
+@Service
+public class ProductService {
+    Date today = new Date();
+
+    List<Product> products = Arrays
+            .asList(
+                    new Product(100, "Rice", "Rich in carbohydrates", "Family", 1000, "Foods", today),
+                    new Product(102, "Beans", "Rich in protein", "Drum", 2000, "Foods", today));
+
+    public List<Product> getAllProduct() {
+        System.out.println("Today's date is:" + " " + today);
+        return products;
+    }
+}
