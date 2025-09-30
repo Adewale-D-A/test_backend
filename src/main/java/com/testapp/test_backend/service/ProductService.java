@@ -17,8 +17,15 @@ public class ProductService {
                     new Product(100, "Rice", "Rich in carbohydrates", "Family", 1000, "Foods", today),
                     new Product(102, "Beans", "Rich in protein", "Drum", 2000, "Foods", today));
 
+    Product singleProduct = new Product(100, "Rice", "Rich in carbohydrates", "Family", 1000, "Foods", today);
+
     public List<Product> getAllProduct() {
-        System.out.println("Today's date is:" + " " + today);
+        System.out.println("Got all products");
         return products;
+    }
+
+    public Product updateAProduct(int id) {
+        System.out.println("Product with ID" + id + "successfully updated");
+        return singleProduct;
     }
 }
